@@ -22,7 +22,7 @@ I'm constantly working to produce better experiences for the users that use thos
 | [`@bryancm/nestjs-development-package`](https://www.npmjs.com/package/@bryancm/nestjs-development-package) | Package | Helpers and interfaces for NestJS projects |
 | [`Security.Encryption.AES`](https://www.nuget.org/packages/Security.Encryption.AES) | Package | AES encryption and decryption for .NET |
 | [`BryanCM.Messaging.Utils`](https://www.nuget.org/packages/BryanCM.Messaging.Utils) | Package | RabbitMQ helpers for .NET, including dead-lettering |
-| [`BryanCM.AspNet.Utils`](https://www.nuget.org/packages/AspNet.Utils) | Package | Common utilities dedicated to .NET Projects using C# |
+| [`BryanCM.AspNet.Utils`](https://www.nuget.org/packages/BryanCM.AspNet.Utils) | Package | Common utilities dedicated to .NET Projects using C# |
 | [`ai-setup`](https://github.com/BryanCarrera37/claude-skills/tree/main/plugins/devkit/skills/ai-setup) | Claude Skill | Configuration and/or Initialization of a Versioned Project Memory, Conventions and Rules based on the technology and architecture been used by the developer |
 
 All my packages
